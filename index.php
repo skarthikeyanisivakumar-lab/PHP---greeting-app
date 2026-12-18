@@ -1,3 +1,4 @@
 <?php
-echo "Hello, World!";
+$name = $argv[1] ?? "AWP";
+echo "Hello, $name!";
 
